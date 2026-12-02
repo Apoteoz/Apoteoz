@@ -4,7 +4,7 @@
 
 ## Compétences
 
-- **Langages** : C, C++, OCaml, SQL, notions Python
+- **Langages** : C, C++, OCaml, SQL, Python
 - **Web** : HTML, CSS
 - **Réseaux** : modèle en couches, adressage IP, ARP, Packet Tracer
 - **Outils** : Git, GitHub Copilot
